@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Coaching | Home</title>
+  <meta name="description" content="Premium one-on-one coaching website template with responsive design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-bg"></div>
+
+  <header class="hero" id="home">
+    <nav class="nav container">
+      <a href="#home" class="brand">Elevate</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#coaches">Coaches</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container reveal">
+      <p class="eyebrow">Premium Coaching Studio</p>
+      <h1>One-On-One<br />Coaching</h1>
+      <p class="hero-copy">Build clarity, confidence, and momentum with personalized sessions designed around your goals.</p>
+      <a class="btn btn-primary" href="#contact">Book a Session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="container split reveal">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="Coach and client in a session" />
+        </div>
+        <div class="content">
+          <p class="eyebrow">About Us</p>
+          <h2>Why Our Coaching Service Stands Out</h2>
+          <p>We combine strategic planning with practical accountability so every conversation leads to measurable progress. Your roadmap is tailored, realistic, and built for long-term growth.</p>
+          <a class="btn btn-primary" href="#services">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container reveal">
+        <p class="eyebrow text-center">Our Core Value</p>
+        <h2 class="text-center">How We Support You</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Goal Clarity</h3>
+            <p>Define focused outcomes and convert them into weekly milestones.</p>
+          </article>
+          <article class="card">
+            <h3>Mindset Reset</h3>
+            <p>Replace limiting patterns with sustainable, confident decision-making.</p>
+          </article>
+          <article class="card">
+            <h3>Productive Systems</h3>
+            <p>Create routines that keep your personal and professional goals moving.</p>
+          </article>
+          <article class="card">
+            <h3>Career Momentum</h3>
+            <p>Strengthen leadership, communication, and strategic execution skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist" id="program">
+      <div class="container split reverse reveal">
+        <div class="media">
+          <img src="./images/picture1.png" alt="Coaching planning session" />
+        </div>
+        <div class="content">
+          <p class="eyebrow">Work With Us</p>
+          <h2>Get Our Coaching Service</h2>
+          <ul>
+            <li>Tailored 1:1 coaching roadmap</li>
+            <li>Live weekly strategy sessions</li>
+            <li>Progress tracking dashboard</li>
+            <li>Voice-note support between sessions</li>
+            <li>Quarterly growth reviews</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coaches" id="coaches">
+      <div class="container reveal">
+        <p class="eyebrow text-center">Our Team</p>
+        <h2 class="text-center">Our Life Coaches</h2>
+        <div class="coach-grid">
+          <article class="coach-card">
+            <img src="./images/Propic1.png" alt="Coach Maya" />
+            <div class="coach-body">
+              <h3>Maya Roberts</h3>
+              <p>Mindset & Habit Coach</p>
+              <a class="btn btn-sm" href="#contact">Read More</a>
+            </div>
+          </article>
+          <article class="coach-card">
+            <img src="./images/Propic2.png" alt="Coach Daniel" />
+            <div class="coach-body">
+              <h3>Daniel Moore</h3>
+              <p>Career Strategy Coach</p>
+              <a class="btn btn-sm" href="#contact">Read More</a>
+            </div>
+          </article>
+          <article class="coach-card">
+            <img src="./images/Propic3.png" alt="Coach Amelia" />
+            <div class="coach-body">
+              <h3>Amelia Scott</h3>
+              <p>Performance Coach</p>
+              <a class="btn btn-sm" href="#contact">Read More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container reveal">
+        <p class="eyebrow text-center">Success Stories</p>
+        <h2 class="text-center">Testimonials</h2>
+
+        <div class="testimonial-wrap">
+          <button class="slider-btn" id="prevTestimonial" aria-label="Previous testimonial">&#10094;</button>
+          <article class="testimonial" id="testimonialCard">
+            <img id="tImage" src="./images/test1.png" alt="Client avatar" />
+            <p id="tText">�I doubled my client pipeline within 90 days and finally felt in control of my weekly priorities.�</p>
+            <h3 id="tName">Sophie M.</h3>
+            <span id="tRole">Founder, Creative Studio</span>
+          </article>
+          <button class="slider-btn" id="nextTestimonial" aria-label="Next testimonial">&#10095;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>Elevate</h3>
+        <p>Premium coaching for ambitious professionals ready to grow with direction and consistency.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>hello@elevatecoaching.com</p>
+        <p>+1 (555) 014-2299</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; <span id="year"></span> Elevate Coaching. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
